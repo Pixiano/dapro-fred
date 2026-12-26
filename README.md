@@ -105,7 +105,7 @@ Tests: `python tests\run_all.py` runs every module's self-check with fake models
 
 ## Status
 
-Active, daily-driven, and opinionated. Mark I is the rebuilt FRED; Mark II is being planned. Expect rough edges, honest changelogs and the occasional "why did it say *that*" that turns out to be speech recognition hearing "UP Board" as "UPSC".
+A working personal project, opinionated, and not in daily use right now. Mark I is the rebuilt FRED; Mark II is being planned. Expect rough edges, honest changelogs and the occasional "why did it say *that*" that turns out to be speech recognition hearing "UP Board" as "UPSC".
 
 ## License
 
